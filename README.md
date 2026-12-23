@@ -8,7 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/stormy_carp_7384), committ
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
-| [Top Performing Models](./practice/sql/top-performing-models) | SQL | Medium | 2026-11-07 |
+| [Good Enough to Ship](./practice/sql/good-enough-to-ship) | SQL | Medium | 2026-11-07 |
 | [The Keyholders](./practice/sql/the-keyholders) | SQL | Easy | 2026-11-07 |
 | [A Low Bar](./practice/sql/a-low-bar) | SQL | Easy | 2026-11-07 |
 | [First Name Basis](./practice/sql/first-name-basis) | SQL | Medium | 2026-11-01 |
