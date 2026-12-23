@@ -14,7 +14,7 @@ Scored work from [DataDriven](https://datadriven.io/u/stormy_carp_7384), committ
 | [First Name Basis](./practice/sql/first-name-basis) | SQL | Medium | 2026-11-01 |
 | [User Age Ranking](./practice/sql/user-age-ranking) | SQL | Medium | 2026-11-01 |
 | [Non-Trivial Fatal Errors](./practice/sql/non-trivial-fatal-errors) | SQL | Medium | 2026-11-01 |
-| [Trim Endpoints Right](./practice/sql/trim-endpoints-right) | SQL | Medium | 2026-11-01 |
+| [Identical Strangers](./practice/sql/identical-strangers) | SQL | Medium | 2026-11-01 |
 | [Crowd Size](./practice/sql/crowd-size) | SQL | Easy | 2026-11-01 |
 | [Gone in Seconds](./practice/sql/gone-in-seconds) | SQL | Medium | 2026-11-01 |
 
